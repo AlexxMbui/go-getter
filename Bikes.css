@@ -1,0 +1,34 @@
+body{
+   background-color: orangered;
+
+}
+#img1{
+    width: 100px;
+}
+h1{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+#head{
+margin-left: 400px;
+}
+.carouselimages{
+
+    width: 400px;
+    height:400px ;
+    margin-left: 50px;
+    border-radius: 30px;
+}
+#demo{
+    width: 500px;
+    height: 500px;
+}
+#buttons{
+
+    margin-bottom: 30px;
+}
+#img2,#img3,#img4{
+    width: 200px;
+    border-radius: 10000px;
+
+}

@@ -1,0 +1,18 @@
+#img1,#img2,#img3,#img4,#img5{
+    width: 100px;
+    margin-left: 50px;
+
+}
+
+#div1,#div2,#div3,#div4,#div5{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+   margin-right: 30px;
+
+
+}
+#row1{
+    margin-bottom: 30px;
+}
+
